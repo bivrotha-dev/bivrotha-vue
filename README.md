@@ -22,14 +22,14 @@ const items = bv.useRecommendations({ candidateIds });
 const consent = bv.useConsent();
 ```
 
-| Export                                  | Returns                                                     |
-| --------------------------------------- | ----------------------------------------------------------- |
-| `bv.plugin`                             | `app.use(bv.plugin, options)`: creates the instance         |
-| `bv.useBivrotha()`                      | the instance (also `this.$bv` and `inject("bivrotha")`)     |
-| `bv.useFlag(key, fallback?)`            | `Ref<string>`, live with `pollMs`                           |
-| `bv.useProfile(patterns?)`              | `Ref<FeatureMap>`                                           |
-| `bv.useRecommendations(opts)`           | `Ref<{ id, score }[]>`                                      |
-| `bv.useConsent()`                       | `Ref<{ analytics, personalization, … }>`                    |
-| `bv.trackRouter(instance, router)`      | `page_view` per path change; returns the unsubscriber       |
+| Export                             | Returns                                                 |
+| ---------------------------------- | ------------------------------------------------------- |
+| `bv.plugin`                        | `app.use(bv.plugin, options)`: creates the instance     |
+| `bv.useBivrotha()`                 | the instance (also `this.$bv` and `inject("bivrotha")`) |
+| `bv.useFlag(key, fallback?)`       | `Ref<string>`, live with `pollMs`                       |
+| `bv.useProfile(patterns?)`         | `Ref<FeatureMap>`                                       |
+| `bv.useRecommendations(opts)`      | `Ref<{ id, score }[]>`                                  |
+| `bv.useConsent()`                  | `Ref<{ analytics, personalization, … }>`                |
+| `bv.trackRouter(instance, router)` | `page_view` per path change; returns the unsubscriber   |
 
 On the server (Nuxt SSR) the instance is inert. See the SDK's `docs/frameworks.md`.
