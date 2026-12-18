@@ -1,6 +1,6 @@
 {
   "name": "@bivrotha/vue",
-  "version": "0.1.0",
+  "version": "0.3.0",
   "description": "Vue 3 bindings for the Bivrotha browser SDK: plugin, flags, profile, recommendations and consent composables, vue-router tracking",
   "repository": { "type": "git", "url": "git+https://github.com/bivrotha-dev/bivrotha-vue.git" },
   "license": "Apache-2.0",
