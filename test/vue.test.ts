@@ -18,6 +18,7 @@ describe("@bivrotha/vue", () => {
     expect(provided.get(BIVROTHA_KEY)).toBe(app.config.globalProperties.$bv);
     expect(bv.useBivrotha()).toBe(provided.get(BIVROTHA_KEY));
     expect(bv.useFlag("checkout").value).toBe("control");
+    expect(bv.useLookalike({ localHour: 9 }).value).toBeNull(); // null until the edge answers
     bv.useBivrotha().destroy();
     expect(typeof createInstance).toBe("function");
   });

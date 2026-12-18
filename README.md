@@ -29,6 +29,7 @@ const consent = bv.useConsent();
 | `bv.useFlag(key, fallback?)`       | `Ref<string>`, live with `pollMs`                       |
 | `bv.useProfile(patterns?)`         | `Ref<FeatureMap>`                                       |
 | `bv.useRecommendations(opts)`      | `Ref<{ id, score }[]>`                                  |
+| `bv.useLookalike(ctx, opts)`       | `Ref<answer \| null>` for the current anonymous visitor |
 | `bv.useConsent()`                  | `Ref<{ analytics, personalization, … }>`                |
 | `bv.trackRouter(instance, router)` | `page_view` per path change; returns the unsubscriber   |
 

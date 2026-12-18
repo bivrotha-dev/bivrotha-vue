@@ -12,6 +12,8 @@ export {
   type FeatureMap,
   type FullOptions,
   type Instance,
+  type LookalikeContext,
+  type LookalikeOpts,
   type RecItem,
   type RecommendOpts,
 } from "@bivrotha/sdk";
