@@ -1,0 +1,35 @@
+# @bivrotha/vue
+
+Vue 3 bindings for the Bivrotha browser SDK (`@bivrotha/sdk`). Vue is passed in, so the package adds
+no Vue dependency.
+
+```
+npm install @bivrotha/vue @bivrotha/sdk
+```
+
+```ts
+import * as vue from "vue";
+import { createBivrothaVue } from "@bivrotha/vue";
+
+export const bv = createBivrothaVue(vue);
+app.use(bv.plugin, { propertyKey: "bvp_…", consent: "MyCmp" });
+bv.trackRouter(app.config.globalProperties.$bv, router); // with autocapture.pageView off
+
+// in setup():
+const variant = bv.useFlag("checkout"); // Ref<string>, "control" until known
+const profile = bv.useProfile(["interest.*"]); // {} without personalization consent
+const items = bv.useRecommendations({ candidateIds });
+const consent = bv.useConsent();
+```
+
+| Export                                  | Returns                                                     |
+| --------------------------------------- | ----------------------------------------------------------- |
+| `bv.plugin`                             | `app.use(bv.plugin, options)`: creates the instance         |
+| `bv.useBivrotha()`                      | the instance (also `this.$bv` and `inject("bivrotha")`)     |
+| `bv.useFlag(key, fallback?)`            | `Ref<string>`, live with `pollMs`                           |
+| `bv.useProfile(patterns?)`              | `Ref<FeatureMap>`                                           |
+| `bv.useRecommendations(opts)`           | `Ref<{ id, score }[]>`                                      |
+| `bv.useConsent()`                       | `Ref<{ analytics, personalization, … }>`                    |
+| `bv.trackRouter(instance, router)`      | `page_view` per path change; returns the unsubscriber       |
+
+On the server (Nuxt SSR) the instance is inert. See the SDK's `docs/frameworks.md`.
