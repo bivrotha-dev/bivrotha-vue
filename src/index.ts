@@ -11,7 +11,10 @@ export {
   createInstance,
   type EventMap,
   type FeatureMap,
+  type FlagOptions,
+  type FlagsDocument,
   type FullOptions,
+  type InAppMessage,
   type Instance,
   type LookalikeContext,
   type LookalikeOpts,
@@ -20,4 +23,5 @@ export {
   type RecommendOpts,
   type RemovedItem,
 } from "@bivrotha/sdk";
+export type { Result, ResultStatus } from "@bivrotha/sdk/svelte";
 export { BIVROTHA_KEY, createBivrothaVue, type RouteLike, type VueLike } from "@bivrotha/sdk/vue";

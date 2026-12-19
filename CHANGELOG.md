@@ -4,6 +4,13 @@ All notable changes to this SDK. Format: [Keep a Changelog](https://keepachangel
 
 ## [Unreleased]
 
+### Added
+
+- `useFlagResult`, `useFlagValue`, `useFlagValueResult`, `useProfileResult`,
+  `useRecommendationsResult`, `useMessages` and `usePreferences` return refs of
+  `{ data, status, error }` (with `refresh()` and the store's write methods) over the same stores as
+  Svelte and React. Types `Result`, `ResultStatus`, `FlagsDocument`, `InAppMessage`.
+
 ### Changed
 
 - Breaking install: `@bivrotha/sdk` is now a peer dependency (`>=0.4.0 <1`), no longer a dependency, so your app and
