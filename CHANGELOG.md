@@ -11,6 +11,7 @@ All notable changes to this SDK. Format: [Keep a Changelog](https://keepachangel
   now throws `two copies of @bivrotha/sdk are loaded` when it finds a second one). Install
   it next to the binding: `npm i @bivrotha/sdk @bivrotha/vue`.
 - Source maps (with sources) ship in the package.
+- Feature-key examples use `features(["affinity:*", "intent"])` and a result like `{ "affinity:commerce.fashion": 0.7, intent: 2 }` instead of `interest.*`, which the edge never served. Glob rule: `*` matches any run of characters, including `/`, `.` and `:`.
 
 ### Migration
 
