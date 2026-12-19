@@ -17,7 +17,7 @@ bv.trackRouter(app.config.globalProperties.$bv, router); // with autocapture.pag
 
 // in setup():
 const variant = bv.useFlag("checkout"); // Ref<string>, "control" until known
-const profile = bv.useProfile(["interest.*"]); // {} without personalization consent
+const profile = bv.useProfile(["affinity:*", "intent"]); // { "affinity:commerce.fashion": 0.7, intent: 2 }; {} without personalization consent
 const items = bv.useRecommendations({ candidateIds });
 const consent = bv.useConsent();
 ```
