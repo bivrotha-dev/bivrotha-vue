@@ -4,10 +4,13 @@ All notable changes to this SDK. Format: [Keep a Changelog](https://keepachangel
 
 ## [Unreleased]
 
+## [0.4.0] - 2026-12-18
+
 ### Added
 
-- `bv.useLookalike(context, options)`: a ref of the lookalike answer for the current anonymous
-  visitor, null until loaded.
+- `bv.useLookalike(context, options)` and `bv.useLookalikeScore(seed, options)`: refs of the
+  lookalike answer / seed score for the current visitor, null until loaded.
+- Re-exports `BivrothaError` and the `RecItems` / `RemovedItem` types.
 
 ## [0.3.0] - 2026-12-18
 

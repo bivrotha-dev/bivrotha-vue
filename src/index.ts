@@ -14,7 +14,10 @@ export {
   type Instance,
   type LookalikeContext,
   type LookalikeOpts,
+  BivrothaError,
   type RecItem,
+  type RecItems,
   type RecommendOpts,
+  type RemovedItem,
 } from "@bivrotha/sdk";
 export { BIVROTHA_KEY, createBivrothaVue, type RouteLike, type VueLike } from "@bivrotha/sdk/vue";

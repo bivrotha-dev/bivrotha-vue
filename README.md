@@ -30,6 +30,7 @@ const consent = bv.useConsent();
 | `bv.useProfile(patterns?)`         | `Ref<FeatureMap>`                                       |
 | `bv.useRecommendations(opts)`      | `Ref<{ id, score }[]>`                                  |
 | `bv.useLookalike(ctx, opts)`       | `Ref<answer \| null>` for the current anonymous visitor |
+| `bv.useLookalikeScore(seed, opts)` | `Ref<{ score, percentile } \| null>` against a seed     |
 | `bv.useConsent()`                  | `Ref<{ analytics, personalization, … }>`                |
 | `bv.trackRouter(instance, router)` | `page_view` per path change; returns the unsubscriber   |
 
