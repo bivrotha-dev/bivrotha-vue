@@ -37,3 +37,5 @@ const consent = bv.useConsent();
 | `bv.trackRouter(instance, router)` | `page_view` per path change; returns the unsubscriber   |
 
 On the server (Nuxt SSR) the instance is inert. See the SDK's `docs/frameworks.md`.
+
+Found a problem with this package or its docs? [Open an issue](https://github.com/bivrotha-dev/bivrotha-vue/issues/new?template=sdk.yml).
