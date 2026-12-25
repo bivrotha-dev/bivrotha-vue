@@ -18,7 +18,6 @@ app.use(bv.plugin, { propertyKey: "bvp_…", consent: "MyCmp" });
 bv.trackRouter(app.config.globalProperties.$bv, router); // with autocapture.pageView off
 
 // in setup():
-const variant = bv.useFlag("checkout"); // Ref<string>, "control" until known
 const profile = bv.useProfile(["affinity:*", "intent"]); // { "affinity:commerce.fashion": 0.7, intent: 2 }; {} without personalization consent
 const items = bv.useRecommendations({ candidateIds });
 const consent = bv.useConsent();
@@ -28,7 +27,6 @@ const consent = bv.useConsent();
 | ---------------------------------- | ------------------------------------------------------- |
 | `bv.plugin`                        | `app.use(bv.plugin, options)`: creates the instance     |
 | `bv.useBivrotha()`                 | the instance (also `this.$bv` and `inject("bivrotha")`) |
-| `bv.useFlag(key, fallback?)`       | `Ref<string>`, live with `pollMs`                       |
 | `bv.useProfile(patterns?)`         | `Ref<FeatureMap>`                                       |
 | `bv.useRecommendations(opts)`      | `Ref<{ id, score }[]>`                                  |
 | `bv.useLookalike(ctx, opts)`       | `Ref<answer \| null>` for the current anonymous visitor |

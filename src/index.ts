@@ -4,15 +4,13 @@
 //   import { createBivrothaVue } from "@bivrotha/vue";
 //   export const bv = createBivrothaVue(vue);
 //   app.use(bv.plugin, { propertyKey: "bvp_…", consent: "MyCmp" });
-//   const variant = bv.useFlag("checkout"); // Ref<string>, in setup()
+//   const profile = bv.useProfile(); // Ref<FeatureMap>, in setup()
 export {
   type AnyEvents,
   BivrothaError,
   createInstance,
   type EventMap,
   type FeatureMap,
-  type FlagOptions,
-  type FlagsDocument,
   type FullOptions,
   type InAppMessage,
   type Instance,
