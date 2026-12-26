@@ -12,7 +12,6 @@ export {
   type EventMap,
   type FeatureMap,
   type FullOptions,
-  type InAppMessage,
   type Instance,
   type LookalikeContext,
   type LookalikeOpts,
